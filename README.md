@@ -72,7 +72,7 @@ Sisa   : Rp6000
 
 ## Video Presentasi
 
-[Tonton di sini]()
+[Tonton di sini](https://drive.google.com/drive/folders/1LisnFKn0uyAnf-u6-GvwW7HoHLZ9buNc)
 
 ## Keterbatasan
 
