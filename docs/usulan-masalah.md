@@ -1,6 +1,6 @@
 # USULAN MASALAH
 
-## 1. Konteks dan Pengguna
+## 1. KONTEKS DAN PENGGUNA
 yang mengalami ini adalah mahasiswa perantau/anak kos, tinggal di kos dan biasanya makan di kantin kampus, dan  kisaran uang makan per hari nya itu sekitaran Rp20.000-30.000.
 
 ## 2. MASALAH DAN CARA SAAT INI
@@ -12,7 +12,7 @@ biasanya selama ini mereka mengatasi masalah ini dengan menyari makanan secara m
 saya ngobrol dengan teman saya, dan dia bilang bahwa selama ini dia selalu kebingungan untuk membeli makanan apa untuk sarapan, makan siang, dan makan malam, dan ketika dia beli makanan pun dia sering boros duit dan malah beli makanan yg lebih mahal dan membuat budget makan dia buat hari itu selalu melebihi batas yg seharusnya dan bikin efek berantai sampai uang bulanan dia tidak cukup untuk bulan ini dan dia sudah kehabisan uang sebelum waktunya.
 
 ## 4. SOLUSI DAN MANFAAT
-Solusi dari permasalahan ini adalah dengan mwmbikin sebuah program sistem rekomendasi makan harian berbasis budget pengguna, jadi cara kerjanya itu pengguna memasukkan budget makan harian, lalu program memilih menu termurah untuk sarapan, makan siang, dan makan malam. Hasilnya berupa tiga menu, total pengeluaran, dan sisa budget. Kalau budget kurang, program menampilkan kebutuhan minimalnya, selain itu pengguna bisa melihat semua menu makanan yg tersedia atau menambahkan menu makan sendiri, dan pengguna juga bisa searching menu dengan mengetik nama makanan nya jika tersedia di list menu makanannya. Manfaat nya adalah bisa menghemat pengeluaran dan budget cukup untuk sarapan sampai makan malam dan akhirnya pengguna tidak kebingungan lagi untuk makan apa disaat ingin makan.
+Solusi dari permasalahan ini adalah dengan membikin sebuah program sistem rekomendasi makan harian berbasis budget pengguna, jadi cara kerjanya itu pengguna memasukkan budget makan harian, lalu program memilih menu termurah untuk sarapan, makan siang, dan makan malam. Hasilnya berupa tiga menu, total pengeluaran, dan sisa budget. Kalau budget kurang, program menampilkan kebutuhan minimalnya, selain itu pengguna bisa melihat semua menu makanan yg tersedia atau menambahkan menu makan sendiri, dan pengguna juga bisa searching menu dengan mengetik nama makanan nya jika tersedia di list menu makanannya. Manfaat nya adalah bisa menghemat pengeluaran dan budget cukup untuk sarapan sampai makan malam dan akhirnya pengguna tidak kebingungan lagi untuk makan apa disaat ingin makan.
 
 ## 5. BATASAN
 - Data menu hanya simulasi, bukan harga real-time.
