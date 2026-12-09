@@ -126,15 +126,15 @@ void cariMenu()
         return;
     }
 
-    char kunci[60];
+    char namaDicari[60];
     int ketemu = 0;
 
     printf("Makanan yang dicari: ");
-    scanf(" %[^\n]", kunci);
+    scanf(" %[^\n]", namaDicari);
 
     for(int i = 0; i < jumlah; i++)
     {
-        if(strcmp(daftar[i].nama, kunci) == 0)
+        if(strcmp(daftar[i].nama, namaDicari) == 0)
         {
             printf("Ditemukan: %s - Rp%d\n", daftar[i].nama, daftar[i].harga);
             ketemu = 1;
