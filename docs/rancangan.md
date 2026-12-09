@@ -2,10 +2,10 @@
 
 ## 1. Flowchart
 ### Alur program utama (main)
-![Flowchart main](flowchart-main.png)
+![Flowchart main](images/flowchart-main.png)
 
 ### Alur rekomendasi()
-![Flowchart rekomendasi](flowchart-rekomendasi.png)
+![Flowchart rekomendasi](images/flowchart-rekomendasi.png)
 
 ## 2. Rancangan Struct dan Data
 Satu menu punya tiga atribut, jadi saya simpan dalam struct `Menu`:
